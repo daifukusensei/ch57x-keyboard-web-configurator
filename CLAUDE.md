@@ -3,6 +3,9 @@
 Single-file web editor and WebHID uploader for [kriomant/ch57x-keyboard-tool](https://github.com/kriomant/ch57x-keyboard-tool) YAML mappings.
 The deliverable `ch57x-keyboard-web-configurator.html` is **built** from `src/`; never edit it by hand.
 
+**Stack:** `web` (skill `stack-web`: shared toolchain, test patterns, pitfalls). This repo is the
+stack's reference project; the rules in this file stay authoritative here.
+
 ## Commands
 ```sh
 npm ci
@@ -42,7 +45,7 @@ Edit `src/`, then `npm run build && npm test` before committing.
 - Do **not** ask the user the questions in HANDOFF.md §7 "Awaiting the user" at session start; the user will answer them when ready (decided 2026-11-19). Keep them listed in §7, record answers there when given, and remove each item once it is resolved.
 
 ## Housekeeping
-- Commit as the repo's existing author, `daifukusensei`. Git has no global identity here, so pass `-c user.name=... -c user.email=...` (the email is in `git log`).
+- Commit as `daifukusensei` (git identity is set globally since 2026-12).
 - `gh` is installed and logged in. Use it to check CI after a push (`gh run list`, `gh run watch`, `gh run view --log-failed`) and for PRs.
 - Keep the docs current **in the same commit** as each change: this file (commands, invariants, pitfalls), HANDOFF.md (§3 architecture, §4 protocol, §6 tests, §7 open items, §9 history, §10 pitfalls), README.md (layout).
 - Keep all project notes and instructions in these committed files, **not** in Claude Code's private memory directory (`~/.claude/projects/…/memory`). The user wants every Claude note versioned in the repo.
